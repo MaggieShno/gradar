@@ -37,12 +37,18 @@ fetch('./config.json').then(function(response) {
       { name: "Datastores" },
       { name: "Data Management" },
     ],
+
 rings: [
     { name: "ADOPT", color: "#2563A6" },
     { name: "TRIAL", color: "#159A8C" },
     { name: "ASSESS", color: "#D6A23A" },
     { name: "HOLD", color: "#C56B76" }
 ],
+colors: {
+    background: "#F4F6F8",
+    grid: "#CBD2DA",
+    inactive: "#E5E9EF"
+},
     entries: data.entries
   });
 }).catch(function(err) {
