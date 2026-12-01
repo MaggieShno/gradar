@@ -3,21 +3,26 @@
 
 <head>
 <meta http-equiv="Content-type" content="text/html; charset=utf-8">
-<meta name="description" content="Zalando Tech Radar: a tool to visualize technology choices, inspire and support Engineering teams at Zalando to pick the best technologies for new projects">
+<meta name="description" content="G-Radar prototype: a tool to visualize NN technology choices, inspire and support project teams. Based on Zalando Tech Radar implementation>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Zalando Tech Radar</title>
+<title>Maggie's G-Radar</title>
 <link rel="shortcut icon" href="https://www.zalando.de/favicon.ico">
 
 <script src="https://d3js.org/d3.v7.min.js"></script>
 <script src="radar.js"></script>
 
-<link rel="stylesheet" href="radar.css">
+<link rel="icon" href="data:,">
 </head>
 
 <body>
 
-<svg id="radar"></svg>
+<header class="site-header">
+  <h1>Technology Radar</h1>
+  <p>Engineering · Technology · Innovation</p>
+</header>
 
+<svg id="radar"></svg>
+  
 <script>
 fetch('./config.json').then(function(response) {
   return response.json();
