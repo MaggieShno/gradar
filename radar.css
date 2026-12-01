@@ -1,97 +1,28 @@
+
+/* =========================================
+   TRADAR - TECHNOLOGY RADAR
+   Light, balanced corporate design
+   ========================================= */
+
+/* ---------- GLOBAL PAGE ---------- */
+
+html,
 body {
-  font-family: 'Source Sans Pro', arial, helvetica, sans-serif;
-  padding-bottom: 50px;
-}
-h3 {
-  margin-top: 50px;
-}
-li {
-  margin: 25px 50px 0 0;
-}
-table {
-  width: 1400px;
-  margin: 0 50px 0 50px;
-}
-td {
-  width: 50%;
-  vertical-align: top;
-  padding-right: 60px;
-}
-.hover-underline {
-  text-decoration: none;
-}
-.hover-underline:hover {
-  text-decoration: underline;
-}
-/* Neutral Technology Radar branding */
-
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  color: #263445;
-  background: #ffffff;
-}
-
-.site-header {
-  text-align: center;
-  padding: 28px 15px 10px;
-}
-
-.site-header h1 {
-  font-size: 32px;
-  font-weight: 600;
-  margin-bottom: 6px;
-  color: #263445;
-}
-
-.site-header p {
-  color: #718096;
-  font-size: 14px;
-  letter-spacing: 1px;
-}
-
-.intro {
-  width: 90%;
-  max-width: 1200px;
-  margin: 35px auto;
-  border-collapse: separate;
-  border-spacing: 25px 15px;
-}
-
-.intro td {
-  vertical-align: top;
-  line-height: 1.6;
-}
-
-.intro h3 {
-  color: #263445;
-  font-size: 19px;
-}
-
-.intro p,
-.intro li {
-  color: #526174;
-  font-size: 14px;
-}
-
-
-/* =====================================
-   TRADAR - LIGHT & BALANCED DESIGN
-   ===================================== */
-
-/* Overall page */
-body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
     background-color: #F1F4F7;
     color: #263445;
     font-family: Arial, Helvetica, sans-serif;
-    margin: 0;
 }
 
-/* Main heading */
+/* ---------- HEADER ---------- */
+
 .site-header {
-    background-color: #FFFFFF;
+    background-color: transparent;
     text-align: center;
-    padding: 32px 20px 24px;
-    margin-bottom: 20px;
+    padding: 35px 20px 25px;
+    margin: 0 auto;
 }
 
 .site-header h1 {
@@ -109,26 +40,30 @@ body {
     margin: 0;
 }
 
-/* Radar visualization */
+/* ---------- RADAR VISUALIZATION ---------- */
+
 #radar {
     display: block;
-    margin: 20px auto;
-    max-width: 1200px;
     width: 100%;
+    max-width: 1200px;
+    height: auto;
+    margin: 0 auto 25px;
+    background: transparent;
 }
 
-/* Information section */
+/* ---------- INFORMATION SECTION ---------- */
+
 .intro {
     width: 90%;
     max-width: 1200px;
     margin: 35px auto;
     border-collapse: separate;
-    border-spacing: 16px;
+    border-spacing: 14px;
 }
 
 .intro td {
     background-color: #FFFFFF;
-    border: 1px solid #E3E8EF;
+    border: 1px solid #E1E6ED;
     border-radius: 10px;
     padding: 24px;
     vertical-align: top;
@@ -146,21 +81,38 @@ body {
 .intro li {
     color: #526174;
     font-size: 14px;
+    line-height: 1.7;
 }
 
-/* Responsive layout */
+/* ---------- LINKS ---------- */
+
+a {
+    color: #2563A6;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+
 @media (max-width: 700px) {
+
+    .site-header {
+        padding: 25px 15px 20px;
+    }
+
+    .site-header h1 {
+        font-size: 26px;
+    }
+
     .intro {
-        width: 95%;
+        width: 96%;
         border-spacing: 8px;
     }
 
     .intro td {
         padding: 14px;
     }
-
-    .site-header h1 {
-        font-size: 26px;
-    }
 }
-
