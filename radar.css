@@ -18,39 +18,37 @@ body {
 
 /* ---------- TRADAR CENTERED HEADER ---------- */
 
-body > header.site-header {
-    display: block !important;
-    position: relative !important;
-    width: 100vw !important;
-    max-width: 100vw !important;
-    margin-left: calc(50% - 50vw) !important;
-    margin-right: calc(50% - 50vw) !important;
-    padding: 38px 20px 28px !important;
-    box-sizing: border-box !important;
+/* ---------- TRADAR HEADER ---------- */
+
+.site-header {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 38px 20px 28px;
     text-align: center !important;
-    float: none !important;
+    margin: 0;
+    float: none;
 }
 
-body > header.site-header h1 {
-    display: block !important;
-    width: 100% !important;
+.site-header h1 {
+    display: block;
     text-align: center !important;
-    margin: 0 0 10px !important;
-    font-size: 34px !important;
-    font-weight: 600 !important;
-    color: #263445 !important;
+    width: 100%;
+    margin: 0 0 10px;
+    font-size: 34px;
+    font-weight: 600;
+    color: #263445;
 }
 
-body > header.site-header p {
-    display: block !important;
-    width: 100% !important;
+.site-header p {
+    display: block;
     text-align: center !important;
-    margin: 0 !important;
-    font-size: 14px !important;
-    letter-spacing: 1.2px !important;
-    color: #718096 !important;
+    width: 100%;
+    margin: 0;
+    font-size: 14px;
+    letter-spacing: 1.2px;
+    color: #718096;
 }
-
 
 
 /* ---------- RADAR VISUALIZATION ---------- */
@@ -112,10 +110,10 @@ a:hover {
 
 @media (max-width: 700px) {
 
-    .site-header {
-        padding: 25px 15px 20px;
-    }
-
+.site-header {
+    padding: 25px 15px 20px;
+}
+   
     .site-header h1 {
         font-size: 26px;
     }
