@@ -3,7 +3,7 @@
 
 <head>
 <meta http-equiv="Content-type" content="text/html; charset=utf-8">
-<meta name="description" content="Radar prototype: a tool to visualize NN technology choices, inspire and support project teams. Based on Zalando Tech Radar implementation>
+<meta name="description" content="G-Radar prototype: a tool to visualize NN technology choices, inspire and support project teams. Based on Zalando Tech Radar implementation>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="icon" href="data:,">
@@ -29,8 +29,8 @@ fetch('./config.json').then(function(response) {
 }).then(function(data) {
   radar_visualization({
     repo_url: "https://github.com/MaggieShno/gradar",
-    title: "Radar",
-    date: ,
+    title: ".",
+    date: data.date,
     quadrants: [
       { name: "Languages" },
       { name: "Infrastructure" },
