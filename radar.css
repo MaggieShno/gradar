@@ -16,29 +16,39 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-/* ---------- HEADER ---------- */
+
+/* ---------- CENTERED HEADER ---------- */
 
 .site-header {
-    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     text-align: center;
-    padding: 35px 20px 25px;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 38px 20px 28px;
     margin: 0 auto;
+    background: transparent;
 }
 
 .site-header h1 {
     color: #263445;
-    font-size: 32px;
+    font-size: 34px;
     font-weight: 600;
     letter-spacing: -0.5px;
-    margin: 0 0 8px;
+    text-align: center;
+    margin: 0 0 10px;
 }
 
 .site-header p {
     color: #718096;
     font-size: 14px;
-    letter-spacing: 1px;
+    letter-spacing: 1.2px;
+    text-align: center;
     margin: 0;
 }
+
 
 /* ---------- RADAR VISUALIZATION ---------- */
 
