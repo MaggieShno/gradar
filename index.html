@@ -17,8 +17,8 @@
 <body>
 
 <header class="site-header">
-  <h1>G-Radar</h1>
-  <p>Technology · Funding · Innovation</p>
+    <h1>Technology Radar</h1>
+    <p>Technology · Funding · Innovation</p>
 </header>
 
 <svg id="radar"></svg>
@@ -29,7 +29,7 @@ fetch('./config.json').then(function(response) {
 }).then(function(data) {
   radar_visualization({
     repo_url: "https://github.com/MaggieShno/gradar",
-    title: "Maggie's G-Radar",
+    title: ".",
     date: data.date,
     quadrants: [
       { name: "Languages" },
